@@ -1,0 +1,1 @@
+![Screen flow](https://github.com/MazharulIslam-Naim/SOSgame-frontend/blob/master/assets/images/SOS%20-%20Interface%20Screens%20%26%20Flow.jpg)
